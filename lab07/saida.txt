@@ -1,0 +1,49 @@
+FILA ATUAL: Lembrete::::
+PILHA ATUAL: 
+####
+num:#13#
+FILA ATUAL: 
+PILHA ATUAL: Lembrete::::
+####
+FILA ATUAL: escrever
+PILHA ATUAL: Lembrete::::
+####
+FILA ATUAL: escreverrelatorio
+PILHA ATUAL: Lembrete::::
+####
+FILA ATUAL: escreverrelatorio
+PILHA ATUAL: Lembrete:
+####
+FILA ATUAL: escreverrelatoriodeeeEPP
+PILHA ATUAL: Lembrete:
+####
+FILA ATUAL: escreverrelatoriodeeeEPPfisica
+PILHA ATUAL: Lembrete:
+####
+FILA ATUAL: escreverrelatoriodeeeEPPfisicareferente
+PILHA ATUAL: Lembrete:
+####
+FILA ATUAL: escreverrelatoriodeeeEPPfisicareferentea
+PILHA ATUAL: Lembrete:
+####
+num:#27#
+FILA ATUAL: fisicareferentea
+PILHA ATUAL: Lembrete:escreverrelatoriodeeeEPP
+####
+FILA ATUAL: fisicareferenteaaula
+PILHA ATUAL: Lembrete:escreverrelatoriodeeeEPP
+####
+FILA ATUAL: fisicareferenteaaula
+PILHA ATUAL: Lembrete:escreverrelatoriodee
+####
+FILA ATUAL: fisicareferenteaaula12.
+PILHA ATUAL: Lembrete:escreverrelatoriodee
+####
+num:#20#
+FILA ATUAL: ula12.
+PILHA ATUAL: Lembrete:escreverrelatoriodeefisicareferenteaa
+####
+num:#8#
+FILA ATUAL: 
+PILHA ATUAL: Lembrete:escreverrelatoriodeefisicareferenteaaula12.
+####
